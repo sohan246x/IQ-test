@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2b1033">
+<title>শুভ জন্মদিন, চুমকি ✨</title>
+<meta property="og:title" content="তোমার জন্য একটি চিঠি আছে 💌">
+<meta property="og:description" content="শুভ জন্মদিন, চুমকি">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎂</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Galada&family=Hind+Siliguri:wght@400;600&family=Tiro+Bangla&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--rose:#ff8fb1;--gold:#ffd57a;--lilac:#cdb0ff;--paper:#fff6f1;--ink:#45183c}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{background:#2b1033}
+body{font-family:"Hind Siliguri",sans-serif;color:var(--paper);background:radial-gradient(circle at 50% 0,#6b2464,#2b1033 70%);text-align:center;overflow-x:hidden;touch-action:manipulation}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+main{position:relative;min-height:100vh;min-height:100dvh;display:flex;align-items:center;justify-content:center;padding:calc(28px + env(safe-area-inset-top)) 20px calc(28px + env(safe-area-inset-bottom))}
+section{display:none;width:100%;max-width:440px;flex-direction:column;align-items:center}
+section.on{display:flex;animation:in .7s ease both}
+@keyframes in{from{opacity:0;transform:translateY(16px)}}
+h1,h2,.script{font-family:Galada,cursive;font-weight:400}
+h1{font-size:clamp(4.5rem,min(30vw,19vh),9rem);line-height:1.45;padding:0 .15em;background:linear-gradient(100deg,var(--gold),var(--rose),#fff,var(--lilac),var(--gold));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 8s linear infinite}
+@keyframes shine{to{background-position:150% 0}}
+h2{font-size:1.8rem;line-height:1.6}
+.lead{font:2.1rem Galada,cursive}
+.en{font:1.35rem Galada,cursive;color:var(--lilac)}
+.hint{margin-top:18px;opacity:.85}
+button{cursor:pointer;user-select:none}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+.btn{font:600 1.05rem "Hind Siliguri",sans-serif;border:0;border-radius:99px;padding:13px 28px;margin-top:26px;background:linear-gradient(90deg,var(--rose),var(--gold));color:var(--ink);transition:transform .15s}
+.btn:active{transform:scale(.95)}
+.env{position:relative;width:260px;height:170px;margin-top:100px;border:0;background:none;perspective:800px}
+.env span{position:absolute;display:block}
+.back{inset:0;background:#b84a7c;border-radius:12px}
+.sheet{left:16px;right:16px;top:14px;height:140px;background:var(--paper);border-radius:8px;z-index:2;color:var(--ink);font:1.4rem/3 Galada,cursive;transition:transform .7s .35s}
+.front{inset:0;z-index:3;background:linear-gradient(#e56f9f,#f58bb0);clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%);border-radius:12px}
+.flap{left:0;right:0;top:0;height:60%;z-index:4;background:#ff9dbf;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .5s,z-index 0s .25s}
+.seal{left:calc(50% - 25px);top:72px;width:50px;height:50px;border-radius:50%;background:var(--gold);color:#a3245b;font:28px/50px serif;z-index:5;transition:opacity .2s;animation:beat 1.4s infinite}
+@keyframes beat{50%{transform:scale(1.12)}}
+.open .flap{transform:rotateX(180deg);z-index:1}
+.open .sheet{transform:translateY(-80px)}
+.open .seal{opacity:0}
+.note{width:100%;background:var(--paper);color:var(--ink);border-radius:8px 32px;padding:30px 24px;text-align:left;font-size:1.08rem;line-height:1.9;box-shadow:0 18px 40px #0006}
+.note h2{color:#b83270}
+.note p{margin-top:14px;animation:in .8s ease both}
+.note .sign{text-align:right;font:1.5rem/1.7 Galada,cursive;color:#b83270}
+.sign small{display:block;font:600 .9rem "Hind Siliguri",sans-serif;color:var(--ink)}
+.cake{position:relative;width:240px;height:210px;margin-top:16px}
+.cake i{position:absolute;display:block}
+.tier1{left:0;bottom:0;width:240px;height:72px;border-radius:14px;background:var(--rose)}
+.tier2{left:36px;bottom:72px;width:168px;height:62px;border-radius:14px 14px 0 0;background:var(--lilac)}
+.tier1::before,.tier2::before{content:"";position:absolute;left:0;right:0;top:0;height:22px;background:radial-gradient(circle at 12px 10px,var(--paper) 11px,transparent 12px) repeat-x 0 0/24px 24px,linear-gradient(var(--paper) 10px,transparent 10px)}
+.candle{bottom:134px;width:10px;height:44px;border-radius:3px;background:repeating-linear-gradient(45deg,#fff 0 5px,#e8558c 5px 10px)}
+.candle::after{content:"";position:absolute;left:-2px;top:-22px;width:14px;height:22px;border-radius:50% 50% 45% 45%/65% 65% 35% 35%;background:radial-gradient(circle at 50% 70%,#fff,var(--gold) 45%,#ff7a3d);animation:flick .35s infinite alternate}
+@keyframes flick{to{transform:scale(.85,1.12) rotate(3deg)}}
+.out .candle::after{animation:puff 1s forwards}
+@keyframes puff{to{opacity:0;transform:translateY(-30px) scale(.4)}}
+#wish{margin-top:22px;animation:in .9s ease both}
+.script{font-size:1.5rem;line-height:1.7;color:var(--gold);margin-top:8px}
+.note{position:relative;margin-top:30px;padding:48px 28px 34px;border-radius:10px;font-family:"Tiro Bangla",serif}
+.note::before{content:"";position:absolute;inset:10px;border:1px solid #c9973f99;border-radius:6px;pointer-events:none}
+.mono{position:absolute;top:-30px;left:calc(50% - 30px);width:60px;height:60px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe7ac,#d9a441);color:#7a1f4a;font:1.9rem/60px Galada,cursive;text-align:center;box-shadow:0 6px 14px #0004}
+.note .date{text-align:right;font-size:.95rem;opacity:.75;margin:0}
+#bouquet{width:min(260px,70vw);height:auto;margin-top:8px}
+.bloom{transform-box:fill-box;transform-origin:center;animation:bloom 1s cubic-bezier(.2,1.4,.4,1) both}
+@keyframes bloom{from{transform:scale(0) rotate(-60deg)}}
+.wishes{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;width:100%;margin-top:12px}
+.wcard{min-height:108px;padding:10px 6px;border:1px solid #ffd57a88;border-radius:16px;background:#ffffff14;color:var(--paper);font:1.05rem/1.5 "Tiro Bangla",serif;transition:transform .2s,background .3s}
+.wcard i{font-style:normal;font-size:2.2rem}
+.wcard span{display:none}
+.wcard.seen{background:#ff8fb13d}
+.wcard.seen i{display:none}
+.wcard.seen span{display:block;animation:in .5s both}
+.tier1{font:1.9rem/92px Galada,cursive;color:#7a1f4a}
+.env{transition:transform .2s}
+@media (min-width:760px){section{max-width:580px}.note{padding:60px 56px 44px;font-size:1.2rem}.wishes{gap:18px}}
+@media (max-height:720px){.env{margin-top:84px}.lead{font-size:1.6rem}main{padding-top:12px;padding-bottom:12px}}
+@media (hover:hover){.btn:hover:not(:active),.wcard:hover,.env:hover{transform:translateY(-4px)}}
+@media (prefers-reduced-motion:reduce){.bloom,h1,.seal,.candle::after{animation:none}}
+</style>
+</head>
+<body>
+<canvas aria-hidden="true"></canvas>
+<main>
+<section id="home" class="on">
+  <p class="lead">শুভ জন্মদিন</p>
+  <h1>চুমকি</h1>
+  <p class="en">Happy Birthday, Chumke</p>
+  <button class="env" id="env" aria-label="চিঠিটা খোলো">
+    <span class="back"></span><span class="sheet">তোমার জন্য 💌</span><span class="front"></span><span class="flap"></span><span class="seal">♥</span>
+  </button>
+  <p class="hint">চিঠিটি পড়তে খামটি খোলো</p>
+</section>
+
+<section id="letter">
+  <article class="note">
+    <div class="mono">চ</div>
+    <p class="date">৩০ ডিসেম্বর ২০২৬</p>
+    <h2>প্রিয় চুমকি,</h2>
+    <p>শুভ জন্মদিন।</p>
+    <p>জীবনের এই বিশেষ দিনে তোমাকে জানাই আন্তরিক শুভেচ্ছা ও অফুরন্ত শুভকামনা। আজকের দিনটি তোমার জন্য আনন্দ, হাসি আর সুন্দর সব মুহূর্তে ভরে উঠুক।</p>
+    <p>তোমার নামের মতোই আগামী দিনগুলো হোক উজ্জ্বল ও ঝলমলে। মনের ভেতর যত্নে রাখা স্বপ্ন আর আশাগুলো একে একে পূরণ হোক, এই প্রত্যাশা করি।</p>
+    <p>সুস্থ থেকো, ভালো থেকো, আর তোমার মুখের হাসিটি সবসময় অটুট থাকুক। জীবনের নতুন এই বছরটি তোমার জন্য বয়ে আনুক সাফল্য ও প্রশান্তি।</p>
+    <p class="sign">শুভেচ্ছান্তে,<br>শাহরিয়ার সোহান<small>তোমার ছোটবেলার বন্ধু</small></p>
+  </article>
+  <button class="btn" id="toGift">তোমার জন্য একটি উপহার 💐</button>
+</section>
+
+<section id="gift">
+  <h2>তোমার জন্য কিছু ফুল</h2>
+  <svg id="bouquet" viewBox="0 0 240 260" aria-hidden="true"></svg>
+  <p class="hint">তিনটি শুভকামনা রাখা আছে, খুলে দেখো</p>
+  <div class="wishes">
+    <button class="wcard"><i>😊</i><span>তোমার হাসি অমলিন থাকুক</span></button>
+    <button class="wcard"><i>🌿</i><span>সুস্থ আর ভালো থেকো</span></button>
+    <button class="wcard"><i>🌟</i><span>সব স্বপ্ন সত্যি হোক</span></button>
+  </div>
+  <button class="btn" id="toCake">এবার কেকের পালা 🎂</button>
+</section>
+
+<section id="party">
+  <h2>চোখ বন্ধ করে একটা উইশ করো</h2>
+  <div class="cake">
+    <i class="candle" style="left:85px"></i><i class="candle" style="left:115px"></i><i class="candle" style="left:145px"></i>
+    <i class="tier2"></i><i class="tier1">চুমকি</i>
+  </div>
+  <button class="btn" id="blow">মোমবাতিতে ফুঁ দাও 🌬️</button>
+  <div id="wish" hidden>
+    <h2>তোমার সব স্বপ্ন পূরণ হোক ✨</h2>
+    <p class="script">Wished by your friend<br>Shahriar Sohan</p>
+    <button class="btn" id="again">চিঠিটা আবার পড়ো</button>
+  </div>
+</section>
+</main>
+<script>
+const $=s=>document.querySelector(s),c=$('canvas'),x=c.getContext('2d');
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const colors=['#ffd57a','#ff8fb1','#cdb0ff','#fff1c9','#8fe3d9'];
+let W,H,parts=[],last=0,ac,until=0;
+
+/* চুমকি (sequin) animation */
+function size(){const d=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0)}
+function make(px,py,vx,vy,life){return{x:px,y:py,vx,vy,life,r:3+Math.random()*4,a:Math.random()*6,col:colors[Math.random()*colors.length|0]}}
+function burst(px,py,n){if(calm)n=8;for(let i=0;i<n&&parts.length<260;i++){const t=Math.random()*6.283,s=1+Math.random()*5;parts.push(make(px,py,Math.cos(t)*s,Math.sin(t)*s-2,90+Math.random()*50))}}
+function draw(now){
+  const k=Math.min((now-last)/16.7,3);last=now;x.clearRect(0,0,W,H);
+  parts=parts.filter(p=>{
+    const fall=p.life===Infinity;
+    if(!fall){p.vy+=.09*k;p.vx*=Math.pow(.98,k);p.life-=k}
+    p.x+=p.vx*k;p.y+=p.vy*k;p.a+=.04*k;
+    if(fall&&p.y>H+10){p.y=-10;p.x=Math.random()*W}
+    if(p.life<=0)return false;
+    const w=Math.abs(Math.cos(p.a));
+    x.globalAlpha=fall?.6:Math.min(1,p.life/30);
+    x.fillStyle=w>.96?'#fff':p.col;
+    x.beginPath();x.ellipse(p.x,p.y,p.r*w+.6,p.r,0,0,6.283);x.ellipse(p.x,p.y,p.r*w*.2,p.r*.2,0,0,6.283);x.fill('evenodd');
+    return true;
+  });
+  requestAnimationFrame(draw);
+}
+addEventListener('resize',size);size();
+if(!calm)for(let i=0;i<45;i++)parts.push(make(Math.random()*W,Math.random()*H,0,.2+Math.random()*.4,Infinity));
+requestAnimationFrame(draw);
+addEventListener('pointerdown',e=>burst(e.clientX,e.clientY,10));
+
+/* birthday tune */
+function play(){
+  const A=window.AudioContext||window.webkitAudioContext;if(!A)return;
+  ac=ac||new A();ac.resume();if(ac.currentTime<until)return;
+  let t=ac.currentTime+.1;
+  '392,.75 392,.25 440,1 392,1 523,1 494,2 392,.75 392,.25 440,1 392,1 587,1 523,2 392,.75 392,.25 784,1 659,1 523,1 494,1 440,2 698,.75 698,.25 659,1 523,1 587,1 523,2'.split(' ').forEach(n=>{
+    const[f,b]=n.split(',').map(Number),d=b*.48,o=ac.createOscillator(),g=ac.createGain();
+    o.type='triangle';o.frequency.value=f;
+    g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.2,t+.03);g.gain.exponentialRampToValueAtTime(.001,t+d);
+    o.connect(g);g.connect(ac.destination);o.start(t);o.stop(t+d);t+=d;
+  });
+  until=t;
+}
+
+/* bouquet */
+const F=[[62,82,'#ff8fb1'],[178,82,'#ff8fb1'],[120,52,'#cdb0ff'],[88,124,'#ffc2d4'],[154,122,'#fff1e8']];
+const flower=([cx,cy,col],i)=>{let g=`<g class="bloom" style="animation-delay:${.3+i*.25}s">`;for(let k=0;k<7;k++)g+=`<ellipse cx="${cx}" cy="${cy-17}" rx="11" ry="19" fill="${col}" stroke="#fff8" transform="rotate(${k*360/7} ${cx} ${cy})"/>`;return g+`<circle cx="${cx}" cy="${cy}" r="10" fill="#ffd57a"/></g>`};
+$('#bouquet').innerHTML=F.map(([cx,cy])=>`<path d="M120 210Q${(cx+120)/2} ${cy+50} ${cx} ${cy}" stroke="#6fc39a" stroke-width="4" fill="none"/>`).join('')
++[[60,140,-50],[180,140,50],[120,145,0]].map(([a,b,r])=>`<ellipse cx="${a}" cy="${b}" rx="10" ry="24" fill="#6fc39a" transform="rotate(${r} ${a} ${b})"/>`).join('')
++F.map(flower).join('')
++'<path d="M55 152L120 182L185 152L140 255H100Z" fill="#b98df5"/><path d="M55 152L120 182L100 255Z" fill="#d3b6ff"/><path d="M120 210Q88 188 92 214Q96 232 120 210Q152 188 148 214Q144 232 120 210Z" fill="#e8558c"/>';
+document.querySelectorAll('.wcard').forEach(b=>b.onclick=e=>{b.classList.add('seen');burst(e.clientX||W/2,e.clientY||H/2,30)});
+$('#toGift').onclick=()=>show('gift');
+
+/* pages */
+function show(id){document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id===id));scrollTo(0,0)}
+document.querySelectorAll('.note p').forEach((p,i)=>p.style.animationDelay=.3+i*.5+'s');
+$('#env').onclick=function(){
+  if(this.classList.contains('open'))return;
+  this.classList.add('open');burst(W/2,H*.65,70);setTimeout(()=>show('letter'),1400);
+};
+$('#toCake').onclick=()=>{$('.cake').classList.remove('out');$('#blow').hidden=false;$('#wish').hidden=true;show('party')};
+$('#blow').onclick=function(){this.hidden=true;$('.cake').classList.add('out');$('#wish').hidden=false;burst(W/2,H*.4,160);play()};
+$('#again').onclick=()=>show('letter');
+</script>
+</body>
+</html>
